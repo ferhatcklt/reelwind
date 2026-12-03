@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>InstaKontrol</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" alt="" width="28" height="28">
+    <h1>InstaKontrol</h1>
+    <label class="switch" title="Açık / Kapalı">
+      <input type="checkbox" id="enabled">
+      <span></span>
+    </label>
+  </header>
+
+  <section>
+    <div class="field">
+      <label for="volume">Varsayılan ses</label>
+      <div class="inline">
+        <input type="range" id="volume" min="0" max="300" step="5">
+        <output id="volumeOut">100%</output>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="maxBoost">En yüksek ses</label>
+      <select id="maxBoost">
+        <option value="1">%100 (yükseltme yok)</option>
+        <option value="2">%200</option>
+        <option value="3">%300</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="seekStep">Sarma adımı</label>
+      <select id="seekStep">
+        <option value="2">2 saniye</option>
+        <option value="5">5 saniye</option>
+        <option value="10">10 saniye</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="position">Çubuk konumu</label>
+      <select id="position">
+        <option value="bottom">Videonun altı</option>
+        <option value="top">Videonun üstü</option>
+      </select>
+    </div>
+
+    <label class="check">
+      <input type="checkbox" id="rememberVolume">
+      Ses ve hızı her videoda koru
+    </label>
+  </section>
+
+  <section class="keys">
+    <h2>Kısayollar</h2>
+    <dl>
+      <dt>Shift + ← / →</dt><dd>Geri / ileri sar</dd>
+      <dt>Shift + ↑ / ↓</dt><dd>Sesi %10 aç / kıs</dd>
+      <dt>Shift + M</dt><dd>Sessiz</dd>
+      <dt>Shift + K</dt><dd>Oynat / durdur</dd>
+      <dt>Shift + .</dt><dd>Hızı değiştir</dd>
+      <dt>Tekerlek</dt><dd>Çubuk üstündeyken ses</dd>
+    </dl>
+  </section>
+
+  <script src="popup.js"></script>
+</body>
+</html>

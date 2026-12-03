@@ -1,0 +1,94 @@
+/* InstaKontrol - yüzen video kontrol çubuğu */
+.igc-bar {
+  position: fixed;
+  z-index: 2147483000;
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  box-sizing: border-box;
+  padding: 6px 10px 6px;
+  border-radius: 12px;
+  background: rgba(12, 12, 16, 0.62);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #fff;
+  font: 600 12px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  opacity: 0.55;
+  transition: opacity 0.15s ease;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.igc-bar.igc-visible { display: flex; }
+.igc-bar:hover, .igc-bar:focus-within { opacity: 1; }
+
+.igc-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+.igc-spacer { flex: 1; }
+
+.igc-time, .igc-pct {
+  flex: none;
+  font-variant-numeric: tabular-nums;
+  min-width: 32px;
+  text-align: center;
+  opacity: 0.9;
+}
+.igc-pct { min-width: 42px; }
+.igc-pct.igc-boost { color: #fdba74; }
+
+.igc-btn {
+  all: unset;
+  flex: none;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #fff;
+}
+.igc-btn:hover { background: rgba(255, 255, 255, 0.16); }
+.igc-btn:focus-visible { outline: 2px solid #c084fc; }
+.igc-btn svg { width: 18px; height: 18px; fill: currentColor; }
+.igc-step {
+  position: absolute;
+  bottom: 1px;
+  right: 2px;
+  font-size: 8px;
+  font-weight: 700;
+}
+.igc-speed {
+  width: auto;
+  min-width: 32px;
+  padding: 0 4px;
+  font-size: 12px;
+}
+
+/* Range çubukları: --igc-fill kadar dolu */
+.igc-range {
+  -webkit-appearance: none;
+  appearance: none;
+  min-width: 0;
+  height: 4px;
+  margin: 0;
+  border-radius: 4px;
+  cursor: pointer;
+  background: linear-gradient(to right, #e1306c 0%, #fd7e14 var(--igc-fill, 0%), rgba(255, 255, 255, 0.28) var(--igc-fill, 0%));
+}
+.igc-range:disabled { opacity: 0.4; cursor: default; }
+.igc-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+.igc-seek { flex: 1; }
+.igc-vol { flex: 0 1 90px; width: 90px; }
+.igc-range:hover { height: 6px; }

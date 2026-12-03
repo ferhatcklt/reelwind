@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "InstaKontrol - Instagram Video Kontrolü",
+  "version": "1.0.0",
+  "description": "Instagram reels, story ve gönderi videolarına saniye çubuğu, ileri/geri sarma, %300'e kadar ses yükseltme ve hız kontrolü ekler.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "InstaKontrol"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": ["storage"]
+}
