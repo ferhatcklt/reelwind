@@ -28,11 +28,11 @@ Instagram'ın web sürümünde eksik olan video kontrollerini ekleyen bir Chrome
 
 ## Kurulum
 
-Eklenti henüz Chrome Web Mağazası'nda yok. Kaynaktan yüklemek için:
+Eklenti henüz Chrome Web Mağazası'nda yok. Kurmak için:
 
-1. Bu repoyu indir veya klonla.
+1. [Son sürümden](https://github.com/ferhatcklt/reelwind/releases/latest) `reelwind-x.y.z.zip` dosyasını indirip aç (ya da bu repoyu klonla).
 2. `chrome://extensions` sayfasını aç ve **Geliştirici modu**nu aç.
-3. **Paketlenmemiş öğe yükle**'ye tıkla ve proje klasörünü seç.
+3. **Paketlenmemiş öğe yükle**'ye tıkla ve `reelwind` klasörünü seç.
 4. [instagram.com](https://www.instagram.com)'u aç ve bir video oynat.
 
 Diğer Chromium tarayıcılarında da çalışır (Brave, Edge, Vivaldi, Arc).
@@ -47,7 +47,7 @@ Ayrıntılı teknik açıklama [İngilizce README](README.md#how-it-works)'de. K
 
 ## Gizlilik
 
-Eklenti sadece `www.instagram.com`'da çalışır, hiçbir yere veri göndermez, ayarlarını sadece tarayıcında (`chrome.storage.local`) saklar.
+Eklenti sadece `www.instagram.com`'da çalışır, hiçbir yere veri göndermez, ayarlarını sadece tarayıcında (`chrome.storage.local`) saklar. Ayrıntılar: [gizlilik politikası](PRIVACY.md).
 
 ## Not
 

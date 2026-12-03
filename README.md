@@ -30,11 +30,11 @@ A Chrome extension that adds the video controls Instagram's web app is missing: 
 
 ## Install
 
-The extension is not on the Chrome Web Store yet. To load it from source:
+The extension is not on the Chrome Web Store yet. To install it:
 
-1. Download or clone this repository.
+1. Download `reelwind-x.y.z.zip` from the [latest release](https://github.com/ferhatcklt/reelwind/releases/latest) and unzip it (or clone this repository).
 2. Open `chrome://extensions` and turn on **Developer mode**.
-3. Click **Load unpacked** and select the project folder.
+3. Click **Load unpacked** and select the `reelwind` folder.
 4. Open [instagram.com](https://www.instagram.com) and play a video.
 
 It also works in other Chromium browsers (Brave, Edge, Vivaldi, Arc).
@@ -67,7 +67,7 @@ icons/          Extension icons
 
 ## Privacy
 
-The extension only runs on `www.instagram.com`, sends nothing anywhere and only stores your settings locally in `chrome.storage.local`.
+The extension only runs on `www.instagram.com`, sends nothing anywhere and only stores your settings locally in `chrome.storage.local`. See the full [privacy policy](PRIVACY.md).
 
 ## Disclaimer
 
