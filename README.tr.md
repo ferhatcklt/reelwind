@@ -1,4 +1,4 @@
-# InstaKontrol
+# Reelwind
 
 Instagram'ın web sürümünde eksik olan video kontrollerini ekleyen bir Chrome eklentisi: saniye çubuğu, ileri/geri sarma, **%300'e kadar** ses, sessiz ve oynatma hızı. Reels, story ve gönderi videolarında çalışır, ayarlarını tarayıcı kapanıp açılsa bile hatırlar.
 

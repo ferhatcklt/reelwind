@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "InstaKontrol - Instagram Video Kontrolü",
+  "name": "Reelwind - Instagram için Video Kontrolü",
   "version": "1.0.0",
   "description": "Instagram reels, story ve gönderi videolarına saniye çubuğu, ileri/geri sarma, %300'e kadar ses yükseltme ve hız kontrolü ekler.",
   "icons": {
@@ -10,7 +10,7 @@
   },
   "action": {
     "default_popup": "popup.html",
-    "default_title": "InstaKontrol"
+    "default_title": "Reelwind"
   },
   "content_scripts": [
     {

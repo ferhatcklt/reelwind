@@ -1,5 +1,5 @@
 /**
- * InstaKontrol - Instagram video kontrol çubuğu
+ * Reelwind - Instagram video kontrol çubuğu
  * Ekranda oynayan videoyu (reels, story, gönderi) bulur ve üstüne tek bir yüzen çubuk koyar:
  * saniye çubuğu, ±N sn sarma, oynat/durdur, ses (%300'e kadar yükseltme), sessiz, hız.
  *
@@ -7,8 +7,8 @@
  * üzerine tıklamak story'yi geçirmez / reels'i durdurmaz.
  */
 (() => {
-  if (window.__INSTA_KONTROL__) return;
-  window.__INSTA_KONTROL__ = true;
+  if (window.__REELWIND__) return;
+  window.__REELWIND__ = true;
 
   // --- 1. AYARLAR ---
   const DEFAULTS = {
@@ -74,7 +74,7 @@
       gains.set(v, gain);
       return gain;
     } catch (e) {
-      console.warn('[InstaKontrol] Ses yükseltme açılamadı:', e);
+      console.warn('[Reelwind] Ses yükseltme açılamadı:', e);
       return null;
     }
   }

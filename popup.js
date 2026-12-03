@@ -1,4 +1,4 @@
-// InstaKontrol - ayarlar. Değişiklikler chrome.storage.local'e yazılır,
+// Reelwind - ayarlar. Değişiklikler chrome.storage.local'e yazılır,
 // açık Instagram sekmeleri storage.onChanged ile anında uygular.
 const DEFAULTS = {
   enabled: true,

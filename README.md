@@ -1,10 +1,10 @@
-# InstaKontrol
+# Reelwind
 
 A Chrome extension that adds the video controls Instagram's web app is missing: a seek bar, skip buttons, a volume slider that goes up to **300%**, mute and playback speed. It works on Reels, Stories and feed videos, and remembers your settings across browser restarts.
 
 [Türkçe](README.tr.md)
 
-<!-- Add a screenshot or GIF here, e.g. ![InstaKontrol on a Reel](docs/demo.gif) -->
+<!-- Add a screenshot or GIF here, e.g. ![Reelwind on a Reel](docs/demo.gif) -->
 
 ## Features
 
